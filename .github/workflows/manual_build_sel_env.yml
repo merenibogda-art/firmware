@@ -40,7 +40,7 @@ on:
           - "esp32-s3-n16r8-st7789v"
           - "esp32s3-st7789"
           - "esp-wroom32-ili9341"
-          - "esp-wroom32-st7789"
+          - "esp-wroom32-st7789-154"
           - "freenove-fnk0103"
           - "Freenove-FNK0104AB"
           - "LAUNCHER_CYD-2432S028"
